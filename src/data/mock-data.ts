@@ -15,8 +15,8 @@ export type Order = {
 };
 
 export const customers: Customer[] = [
-  { id: "C001", name: "Arul", email: "arul@example.com" },
-  { id: "C002", name: "John", email: "john@example.com" },
+  { id: "C001", name: "Customer A", email: "customer.a@example.com" },
+  { id: "C002", name: "Customer B", email: "customer.b@example.com" },
 ];
 
 export const orders: Order[] = [

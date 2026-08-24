@@ -9,7 +9,7 @@ export const getCustomer = tool({
   description:
     "Find a customer by name and return the customer's id, name, and email. Use this before customer-id-based tools when the user supplies only a name. Never guess a customer ID.",
   parameters: z.object({
-    name: z.string().min(1).describe("The customer's name, for example Arul"),
+    name: z.string().min(1).describe("The customer's name, for example Customer A"),
   }),
   async execute({ name }) {
     const customer =

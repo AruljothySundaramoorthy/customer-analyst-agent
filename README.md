@@ -19,11 +19,11 @@ A small TypeScript project showing how one OpenAI agent dynamically chooses amon
 3. Or provide any question:
 
    ```bash
-   npm run dev -- "Who is Arul?"
-   npm run dev -- "Show me Arul's orders."
-   npm run dev -- "How much has Arul spent?"
-   npm run dev -- "Why did Arul spend more in August than July?"
-   npm run dev -- "What is Arul's email?"
+   npm run dev -- "Who is Customer A?"
+   npm run dev -- "Show me Customer A's orders."
+   npm run dev -- "How much has Customer A spent?"
+   npm run dev -- "Why did Customer A spend more in August than July?"
+   npm run dev -- "What is Customer A's email?"
    ```
 
 The console displays each selected tool, its arguments, its result, and the final response. It does not expose private chain-of-thought.
